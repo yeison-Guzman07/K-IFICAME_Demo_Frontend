@@ -61,4 +61,4 @@ Las funcionalidades backend, conexión con base de datos y lógica de recopilaci
 
 ## 👨‍💻 Autor
 
-Juan Pablo Barragán Bueno
+Yeison Alexander Guzman Garzon
